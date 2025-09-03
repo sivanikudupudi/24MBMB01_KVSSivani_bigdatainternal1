@@ -1,0 +1,76 @@
+customer_id,customer_name,locality,restaurant_id,restaurant_name,delivery_partner_id,delivery_partner_name,order_id,order_value,delivery_time,order_status,date_timestamp
+CUST1000,Misty Chavez,Schroederburgh,REST200,Hurst-Pena,DP300,Anthony Noble,ORD4000,1638.06,67,Cancelled,16-09-2024 10:00
+CUST1001,Kathleen Klein,Jasonview,REST201,Ward PLC,DP301,Erica Travis,ORD4001,1782.05,44,Cancelled,01-04-2025 10:00
+CUST1002,Samuel Price,Smithside,REST202,"Atkins, Martinez and Buchanan",DP302,Donald Rodriguez,ORD4002,1560.99,20,Cancelled,17-08-2025 10:00
+CUST1003,Deborah Perez,Port Roger,REST203,"Howard, Jones and Mccoy",DP303,John Moore,ORD4003,279.77,20,Cancelled,04-04-2025 10:00
+CUST1004,Kelly Torres,Ronaldport,REST204,"Gardner, Franco and Wood",DP304,Richard Gonzalez,ORD4004,1802.81,89,Delivered,28-10-2024 10:00
+CUST1005,Mark Carter,Austinmouth,REST205,"Smith, Owen and Copeland",DP305,Shawn Hamilton,ORD4005,223.19,48,Delivered,13-03-2025 10:00
+CUST1006,Lisa Khan,Harryborough,REST206,Brown-Peters,DP306,Casey White,ORD4006,1991.94,45,Delivered,13-12-2024 10:00
+CUST1007,Dustin Benson,East Bobby,REST207,"Perkins, Robinson and Saunders",DP307,Victoria Nixon,ORD4007,286.24,70,Cancelled,05-02-2025 10:00
+CUST1008,Shaun Robertson,Nealburgh,REST208,"Townsend, Barnett and Wallace",DP308,Christopher Rollins,ORD4008,961.76,27,Pending,14-06-2025 10:00
+CUST1009,Gregory Williams,North Jesse,REST209,Pena LLC,DP309,Shannon Ford,ORD4009,213.88,31,Pending,28-03-2025 10:00
+CUST1010,Christopher Morris,North Jennifer,REST210,Arnold-White,DP310,Mrs. Maureen Rich,ORD4010,1560.76,43,Delivered,19-02-2025 10:00
+CUST1011,Todd Ayers,Williamborough,REST211,Long-Mejia,DP311,Juan Armstrong,ORD4011,1899.39,83,Pending,25-06-2025 10:00
+CUST1012,Omar Mccoy,New Kevinside,REST212,Hughes-Terry,DP312,Mark Martinez,ORD4012,1073.54,26,Cancelled,05-11-2024 10:00
+CUST1013,Derrick Wilson,Paulfurt,REST213,Brown-Davis,DP313,Melissa Lopez,ORD4013,1078.91,41,Delivered,18-11-2024 10:00
+CUST1014,Donna Calderon,Port Nicholasville,REST214,Barton LLC,DP314,Michael Potter,ORD4014,1584.85,21,Cancelled,05-11-2024 10:00
+CUST1015,Christopher Mccormick,New Janiceland,REST215,"Johnson, Townsend and Murphy",DP315,Robin Kennedy,ORD4015,1845.37,26,Delivered,30-09-2024 10:00
+CUST1016,Aaron Owens,Gouldfurt,REST216,"Carrillo, Shelton and Singleton",DP316,Manuel Cohen DDS,ORD4016,1364.61,69,Delivered,08-09-2024 10:00
+CUST1017,Anita Zimmerman,North Davidbury,REST217,"Delgado, Cannon and Estrada",DP317,Meagan Bishop,ORD4017,1207.93,47,Pending,31-05-2025 10:00
+CUST1018,David Taylor,Lake Samanthabury,REST218,Gates Ltd,DP318,Nancy Mccarthy,ORD4018,150.89,28,Pending,20-02-2025 10:00
+CUST1019,Abigail Powell,Martinland,REST219,"Fields, York and Kennedy",DP319,Kim White,ORD4019,1233.62,80,Pending,25-04-2025 10:00
+CUST1020,Adam Taylor,Cummingsfort,REST220,Thompson-Velazquez,DP320,Robert Young,ORD4020,482,26,Pending,30-03-2025 10:00
+CUST1021,Maria Johnson,Joshuashire,REST221,Lee Group,DP321,Zachary Nelson,ORD4021,903.93,41,Delivered,27-03-2025 10:00
+CUST1022,Mrs. Amy Johnson,North William,REST222,Clark-Perkins,DP322,Jonathan Fox,ORD4022,862.73,48,Pending,07-05-2025 10:00
+CUST1023,Debra Davis,Eduardoborough,REST223,"Reyes, Cantu and Baker",DP323,Michael Matthews,ORD4023,837.56,44,Cancelled,24-05-2025 10:00
+CUST1024,Mason Roberts,Judithville,REST224,Phillips-Caldwell,DP324,Brandon Hernandez,ORD4024,829.07,36,Cancelled,26-04-2025 10:00
+CUST1025,Philip Johnson,Davisside,REST225,"Ross, Cruz and Morgan",DP325,Alicia Stephenson,ORD4025,1584.94,37,Pending,30-01-2025 10:00
+CUST1026,Tracy Soto,Baldwinmouth,REST226,"Farley, Murray and Reyes",DP326,Rachel Fletcher,ORD4026,620.46,68,Pending,04-09-2024 10:00
+CUST1027,Scott Daugherty,Jonathanborough,REST227,Reid Ltd,DP327,Charlene Miller,ORD4027,150.25,66,Delivered,01-10-2024 10:00
+CUST1028,Richard Pace,New Christopher,REST228,Curry-Beck,DP328,Daniel Burns,ORD4028,1050.8,15,Cancelled,12-11-2024 10:00
+CUST1029,Kimberly Stout,North Timothyfort,REST229,"Schmidt, Holloway and Hernandez",DP329,Ashley Page,ORD4029,218.82,85,Pending,12-06-2025 10:00
+CUST1030,Andrew Norris,New Sarah,REST230,Harper-Thompson,DP330,Angela Nguyen,ORD4030,294.49,17,Pending,09-10-2024 10:00
+CUST1031,Ashley Williams,Petersonberg,REST231,"Bond, Davis and Fischer",DP331,Jacqueline Clements,ORD4031,790.05,80,Pending,03-12-2024 10:00
+CUST1032,Toni Schneider,Jodyberg,REST232,Kramer-Abbott,DP332,Heather Sullivan,ORD4032,1403.41,38,Delivered,19-03-2025 10:00
+CUST1033,Andrew Smith,Andreside,REST233,Rodriguez LLC,DP333,Scott Pearson,ORD4033,394.58,24,Pending,24-05-2025 10:00
+CUST1034,Katelyn Burgess,Port Christopherport,REST234,"Olson, Cherry and Gonzalez",DP334,Dorothy Bowman,ORD4034,404.68,88,Delivered,30-11-2024 10:00
+CUST1035,Eileen Martinez,West Karenchester,REST235,Moore Group,DP335,Tony Gonzalez,ORD4035,1201.82,57,Pending,13-02-2025 10:00
+CUST1036,Ariel Ferguson,Shawburgh,REST236,Mann Inc,DP336,Julie Garner,ORD4036,1734.85,35,Cancelled,10-09-2024 10:00
+CUST1037,Jose Fisher,Beckfurt,REST237,Snyder PLC,DP337,Mr. Anthony Hardin MD,ORD4037,580.01,37,Pending,29-11-2024 10:00
+CUST1038,Kim Strickland,North Jacquelinechester,REST238,"Simmons, Pope and Alvarado",DP338,Darlene Perez MD,ORD4038,1161.1,44,Cancelled,09-06-2025 10:00
+CUST1039,Chad Holmes,West David,REST239,Fernandez Inc,DP339,Anthony Chambers,ORD4039,1147.53,66,Delivered,14-07-2025 10:00
+CUST1040,Kristen Thompson,Lake Amy,REST240,Adams-Benitez,DP340,Nicole Hawkins,ORD4040,1341.68,28,Cancelled,15-08-2025 10:00
+CUST1041,Jeff Warren,Wadebury,REST241,Hurst-Dixon,DP341,Heather Williams,ORD4041,1736.86,51,Delivered,28-01-2025 10:00
+CUST1042,Jeffrey Stewart,Mullinschester,REST242,Roberson PLC,DP342,Susan Harris,ORD4042,1924.79,30,Pending,28-11-2024 10:00
+CUST1043,Linda Mccann,East Monica,REST243,"Hawkins, Hall and Hall",DP343,Wendy Martin,ORD4043,1003.27,76,Pending,24-07-2025 10:00
+CUST1044,Charles Solis,Janeburgh,REST244,Hubbard Group,DP344,Diana Taylor,ORD4044,1327.5,35,Cancelled,02-04-2025 10:00
+CUST1045,Elizabeth Rogers,Jamesfurt,REST245,"Lawson, Watson and Mclaughlin",DP345,Daniel Bowen,ORD4045,1881.83,67,Pending,08-04-2025 10:00
+CUST1046,Bryan Washington,Townsendland,REST246,"Glover, Kelly and Price",DP346,Amy Horn,ORD4046,1769.46,21,Cancelled,05-01-2025 10:00
+CUST1047,Faith White,West Colleenville,REST247,Hobbs-Parker,DP347,Christine Mitchell,ORD4047,616.19,51,Delivered,10-01-2025 10:00
+CUST1048,Andrew Franklin,Rosaleshaven,REST248,"Martin, Sullivan and Jones",DP348,Mark Hancock,ORD4048,1906.39,79,Cancelled,19-05-2025 10:00
+CUST1049,Tyrone Lozano,Mitchellfurt,REST249,Lamb Inc,DP349,Randy Rodriguez,ORD4049,1999.48,56,Cancelled,29-04-2025 10:00
+CUST1050,Michael Lopez,North Luis,REST250,"Flores, Morton and Smith",DP350,Margaret Pena,ORD4050,165.49,57,Cancelled,14-01-2025 10:00
+CUST1051,Heather Baldwin,Jeffreystad,REST251,Freeman-Carroll,DP351,Brandon Kelley,ORD4051,1850,44,Pending,20-11-2024 10:00
+CUST1052,Jessica Nicholson,Charleston,REST252,Grant Group,DP352,Susan King,ORD4052,1715.72,21,Pending,16-02-2025 10:00
+CUST1053,Karen Velez,South Jacksonland,REST253,Haas-Jackson,DP353,Paula Todd,ORD4053,1668.94,69,Pending,04-05-2025 10:00
+CUST1054,Cheryl Barajas,West Loganville,REST254,Ortiz-Spencer,DP354,Deborah Jones,ORD4054,895.11,71,Pending,27-10-2024 10:00
+CUST1055,Sarah Carter,New Nicholasbury,REST255,Hernandez-Wilson,DP355,Nicole Oconnor,ORD4055,1850.71,46,Cancelled,13-11-2024 10:00
+CUST1056,Brittney Smith,West Melanie,REST256,Brown-Waters,DP356,Jeremiah Barnes,ORD4056,673.22,74,Cancelled,20-04-2025 10:00
+CUST1057,Scott Willis,Michellechester,REST257,"Strong, Skinner and Rivas",DP357,Martin Vang,ORD4057,1744.42,40,Cancelled,05-08-2025 10:00
+CUST1058,Angela Pierce,North Kaylaburgh,REST258,Coleman Group,DP358,Whitney Webster,ORD4058,1034.83,27,Cancelled,08-11-2024 10:00
+CUST1059,Brandon Munoz,East Stephenbury,REST259,"Moore, Byrd and Mann",DP359,Thomas Crawford,ORD4059,1237.33,90,Pending,16-11-2024 10:00
+CUST1060,David Colon,North Karahaven,REST260,"Richardson, Jones and Bryant",DP360,Alexis Snyder,ORD4060,805.81,76,Pending,01-10-2024 10:00
+CUST1061,Steven Webb,Lake Heatherville,REST261,Brady-Gay,DP361,Lacey Ponce,ORD4061,601.97,35,Cancelled,08-07-2025 10:00
+CUST1062,Michael Farmer,Johnport,REST262,Oliver Inc,DP362,Sherry Wyatt,ORD4062,651.45,74,Cancelled,24-02-2025 10:00
+CUST1063,Ashlee Gould,South Anthony,REST263,Burnett-Anderson,DP363,Kelly Roberts,ORD4063,1971.04,44,Delivered,27-04-2025 10:00
+CUST1064,Joseph Daniel,Carpenterchester,REST264,Archer Inc,DP364,Daniel Price,ORD4064,1954.22,46,Pending,31-05-2025 10:00
+CUST1065,Maria Smith,Port Virginia,REST265,"Greene, Gordon and Martin",DP365,Erin Brown,ORD4065,1556.8,76,Cancelled,09-06-2025 10:00
+CUST1066,Kyle Simpson,North Stephenfurt,REST266,Mann Group,DP366,Julia Richard,ORD4066,1088.84,73,Delivered,07-02-2025 10:00
+CUST1067,Angela Martin,West Adamfurt,REST267,Steele LLC,DP367,Lynn Johnson,ORD4067,1425.48,66,Pending,26-05-2025 10:00
+CUST1068,Michelle Hamilton,Garciaberg,REST268,Barnett-Sweeney,DP368,Kevin Foster,ORD4068,1693.88,78,Delivered,22-08-2025 10:00
+CUST1069,Tony Smith Jr.,Moorefort,REST269,Clark-Schneider,DP369,Autumn Potter,ORD4069,1902.59,19,Pending,14-12-2024 10:00
+CUST1070,Thomas Hampton,North Johnhaven,REST270,Sheppard-Perkins,DP370,Christopher Ramos,ORD4070,581.54,31,Cancelled,25-04-2025 10:00
+CUST1071,Lisa Flores,Cruzview,REST271,Hughes-Walters,DP371,Jill Benson,ORD4071,788.64,60,Delivered,12-02-2025 10:00
+CUST1072,Pamela Macdonald,Torresland,REST272,"Stokes, Martinez and Hensley",DP372,Sophia Mckee,ORD4072,1060.62,55,Pending,07-10-2024 10:00
+CUST1073,April Edwards,North Madison,REST273,"Lin, Miller and Sandoval",DP373,Kevin Parker,ORD4073,831.9,26,Cancelled,30-12-2024 10:00
+CUST1074,Jessica Washington,Lake Andrewborough,REST274,"Robinson, Smith and Li",DP374,William Lopez,ORD4074,727.17,42,Delivered,19-11-2024 10:00
